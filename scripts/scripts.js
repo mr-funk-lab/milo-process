@@ -109,8 +109,8 @@ const miloLibs = setLibs(LIBS);
   const { loadArea, setConfig, loadStyle } = await import(`${miloLibs}/utils/utils.js`);
   const config = setConfig({ ...CONFIG, miloLibs });
   console.log(config);
-  
-  //check
+
+  //check again
 
   // Fix: SharePoint parser pre-converts Section Metadata to classes,
   // so we rescue them before loadArea wipes them, and force-load the CSS.
